@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Reagan Parke">
+    <meta name="description" content="Where the World's Paths Meet.">
+    <meta name="viewpoint" content="width=device-width, initial-scale-1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kedebideri:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="travel.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>Crossroads Travel</title>
+</head>
+
+<body>
+    <!--start the page head-->
+    <header>
+        <img src="travellogo.png" alt="Logo" width="60" height="61" class="logo">
+        <span>Crossroads Travel</span>
+    </header>
+    <!--start the page head-->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li class="active"><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+<main>
+    <h1>Get a Personalized Travel Plan</h1>
+    <form method="get" class="myform" action="thanks.html">
+
+        <fieldset>
+            <legend>Customer Information</legend>
+            <label>First Name* <input type="text" name="fname" required></label>
+            <label>Last Name* <input type="text" name="lname" required></label>
+            <label>Cell Number* <input type="tel" name="phone" required placeholder="123-456-7890"></label>
+            <label>Email* <input type="email" name="email" placeholder="name@example.com" required></label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Travel Information</legend>
+            <label>What are your desired dates of your travel?<input type="text" name="groupsize" required placeholder="mm/dd/yyyy"></label>
+             <label>Are your dates flexible?
+                <select name="size" required>
+                    <option value="">Please Select</option>
+                    <option value="small">Yes</option>
+                    <option value="large">No</option>
+                </select></label>
+            <label># of people in the group<input type="text" name="groupsize" required></label>
+            <label>Are you Travelling with kids?
+                <select name="size" required>
+                    <option value="">Please Select</option>
+                    <option value="small">Yes</option>
+                    <option value="large">No</option>
+                </select></label>
+            <label>What is your estimated budget? <input type="text" name="budget" required></label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Travel Preferences</legend>
+            <label><input type="radio" name="method" value="weekly" required> Tropical</label>
+            <label><input type="radio" name="method" value="monthly" required> Historic</label>
+            <label><input type="radio" name="method" value="threemonths" required> Cultural</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Adventure Preferences</legend>
+            <label><input type="checkbox" name="realism" value="chosen"> High movement activities (hiking, skiing,
+                etc.)</label>
+            <label><input type="checkbox" name="impressionism" value="chosen"> Relaxation and Leisure (beach time, spa
+                treatments, etc.</label>
+            <label><input type="checkbox" name="expressionism" value="chosen"> City Sightseeing (city tours, museums,
+                etc.)</label>
+            <label><input type="checkbox" name="abstract" value="chosen"> Nature Sights (take in the scenery without the
+                climb) </label>
+            <label><input type="checkbox" name="surrealism" value="chosen"> Water Adventures (snorkling, scuba diving,
+                etc.)</label>
+            <label><input type="checkbox" name="cubism" value="chosen"> Once in a Lifetime Experiences (hot air
+                ballooning, safari, etc.)</label>
+            <label><input type="checkbox" name="food" value="chosen"> Food and Culinary Experiences (markets, cooking
+                classes, local cuisine)</label>
+            <label><input type="checkbox" name="culture" value="chosen"> Arts and Culture (museums, galleries, live
+                performances)</label>
+            <label><input type="checkbox" name="history" value="chosen"> Historical Sites (ruins, monuments, old
+                towns)</label>
+            <label><input type="checkbox" name="wellness" value="chosen"> Wellness and Slow Travel (yoga, thermal baths,
+                quiet mornings)</label>
+            <label><input type="checkbox" name="nightlife" value="chosen"> Nightlife and Entertainment (live music,
+                bars, shows)</label>
+            <label><input type="checkbox" name="wildlife" value="chosen"> Wildlife and Nature Watching (birding,
+                safaris, sanctuaries)</label>
+
+        </fieldset>
+
+        <label>Please provide any additional information or special requests for your travel plan:
+            <textarea name="comments"></textarea>
+        </label>
+
+        <input type="submit" value="Get Your Personalized Travel Plan">
+    </form>
+    </main>
+     <footer class="site-footer">
+                <p>Crossroads Travel Co. · Salt Lake City, Utah</p>
+                <p><a href="tel:+18015550142">(801) 555-0142</a> · <a
+                        href="mailto:hello@crossroadstravel.co">hello@crossroadstravel.co</a></p>
+                <p class="copyright">&copy; 2026 Crossroads Travel Co.</p>
+            </footer>
+
+        </body>
